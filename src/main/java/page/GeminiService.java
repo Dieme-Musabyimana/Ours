@@ -9,7 +9,7 @@ import java.net.http.HttpRequest;
 import java.net.http.HttpResponse;
 
 public class GeminiService {
-    // TIP: Go to AI Studio and generate a NEW key if the 400 error persists
+    // TIP: Go to AI Studio and generate a NEW key if the 400 error persists..
     private static final String API_KEY = "AIzaSyDn7tbqUMvWrSJMzUcQTpNWRJZ_7HV1fnk";
     private static final String URL = "https://generativelanguage.googleapis.com/v1/models/gemini-2.5-flash:generateContent?key=" + API_KEY;    public String askGemini(String prompt) {
         int maxRetries = 3;
