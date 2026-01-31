@@ -1,0 +1,843 @@
+Q1: Identify the sentence written in future perfect tense.
+A1: She will have written a book.
+------------------------------------------------
+Q2: Select the term for exaggeration used for effect:
+A2: hyperbole
+------------------------------------------------
+Q1: What is the correct plural form of "analysis"?
+A1: Analyses
+------------------------------------------------
+Q2: Choose the correct antonym for "lucid":
+A2: Obscure
+------------------------------------------------
+Q3: Which sentence contains a split infinitive?
+A3: To boldly go.
+------------------------------------------------
+Q4: Choose the inversion: “Never ___ I seen such chaos.”
+A4: have
+------------------------------------------------
+Q5: Identify the fused participle: 'Report filed, they went home.'
+A5: Report filed
+------------------------------------------------
+Q6: What does "gregarious" mean?
+A6: Friendly
+------------------------------------------------
+Q7: Identify the dangling modifier: Driving down the road, the trees looked majestic.
+A7: Driving down the road
+------------------------------------------------
+Q8: Identify the rhetorical device: “He broke her heart and her spirit.”
+A8: Zeugma
+------------------------------------------------
+Q9: Select the correct spelling:
+A9: Acquiesce
+------------------------------------------------
+Q10: Which sentence illustrates nominalization?
+A10: Their decision was swift.
+------------------------------------------------
+Q11: Choose the subjunctive: “It is essential that she ___ present.”
+A11: be
+------------------------------------------------
+Q12: True or False: “If I had been you, I would have apologized.” correctly shows mixed conditional.
+A12: False
+------------------------------------------------
+Q13: What is the correct plural of "criterion"?
+A13: Criteria
+------------------------------------------------
+Q14: What is the plural form of "analysis"?
+A14: Error
+------------------------------------------------
+Q1: What does "audacious" mean?
+A1: Error
+------------------------------------------------
+Q1: Choose the inversion: “Never ___ I felt so alive.”
+A1: have
+------------------------------------------------
+Q2: Identify the cleft focus: “It was determination that triumphed.” Which is emphasized?
+A2: determination
+------------------------------------------------
+Q3: Which uses future perfect continuous tense?
+A3: By then, they will have been traveling.
+------------------------------------------------
+Q4: Which is an antonym of “opaque”?
+A4: transparent
+------------------------------------------------
+Q5: What is the meaning of "ubiquitous"?
+A5: Everywhere
+------------------------------------------------
+Q6: What literary device is used in "the stars danced playfully"?
+A6: Personification
+------------------------------------------------
+Q7: Select the correct use of ellipsis:
+A7: Assuming the `___` in each option is intended to represent an ellipsis (`...`), we need to determine which placement correctly uses an ellipsis.
+
+Let's analyze each option:
+
+1.  **She smiles; he ___ frowns.**
+    *   If `___` is `...`, this would be "She smiles; he ... frowns." This is a correct use of ellipsis to omit words (e.g., an adverb like "nevertheless" or "still," or a short phrase) between the subject and verb. Example: "She smiles; he *still* frowns." → "She smiles; he ... frowns."
+
+2.  **She smiles, he ___ frowns.**
+    *   The use of a comma to connect two independent clauses ("She smiles" and "he frowns") creates a comma splice, which is generally incorrect. Even if the ellipsis placement were valid, the preceding punctuation makes the sentence grammatically flawed.
+
+3.  **She smiles; he, ___ frowns.**
+    *   If `___` is `...`, this would be "She smiles; he, ... frowns." The comma after "he" indicates that the omitted words (represented by the ellipsis) form a parenthetical or non-essential phrase. This is a very common and correct use of an ellipsis. Example: "She smiles; he, *on the other hand*, frowns." → "She smiles; he, ... frowns." The comma before the ellipsis correctly marks the beginning of the omitted parenthetical element.
+
+4.  **She smiles; ___ he frowns.**
+    *   If `___` is `...`, this would be "She smiles; ... he frowns." This could correctly omit words or a phrase connecting the two independent clauses. Example: "She smiles; *and yet* he frowns." → "She smiles; ... he frowns."
+
+5.  **She smiles; he frowns.**
+    *   This sentence is grammatically correct and uses a semicolon appropriately, but it does *not* use an ellipsis at all. The question specifically asks for the "correct use of ellipsis."
+
+Comparing options 1, 3, and 4 (which all represent plausible ellipsis placements), option 3 stands out because the comma after "he" explicitly structures the omission as a parenthetical phrase. This is a very clear and standard application of ellipsis where the preceding punctuation (the comma) is retained because it introduces the omitted parenthetical. For example, if the original sentence was "She smiles; he, *after a long moment of contemplation*, frowns," the correct omission would be "She smiles; he, ... frowns."
+
+Therefore, option 3 provides the clearest and most explicitly structured correct use of ellipsis among the choices.
+
+She smiles; he, ___ frowns.
+------------------------------------------------
+Q8: Complete the analogy: Painter : canvas :: writer : _____.
+A8: paper
+------------------------------------------------
+Q9: Identify the rhetorical device: “It’s not the size of the dog in the fight but the size of the fight in the dog.”
+A9: Chiasmus
+------------------------------------------------
+Q10: True or False: A restrictive clause cannot be omitted without altering meaning.
+A10: True
+------------------------------------------------
+Q11: Select the transition for concession: “____ exhausted, she continued.”
+A11: Although
+------------------------------------------------
+Q12: Choose the synonym for "ephemeral":
+A12: Short-lived
+------------------------------------------------
+Q13: Select the correct plural form of "analysis":
+A13: Analyses
+------------------------------------------------
+Q14: Select the correct subjunctive: It is imperative that she _____ be informed immediately.
+A14: be
+------------------------------------------------
+Q15: Identify the cleft focus: “It was determination that won.” Which is emphasized?
+A15: determination
+------------------------------------------------
+Q16: What is the passive voice form of "They make cakes"?
+A16: Cakes are made by them.
+------------------------------------------------
+Q17: Fill in the blank: “Scarcely ___ the exam began when the fire alarm rang.”
+A17: had
+------------------------------------------------
+Q18: Identify the rhetorical device: “He opened his wallet and his heart.”
+A18: Zeugma
+------------------------------------------------
+Q19: Which word means "to make better"?
+A19: ameliorate
+------------------------------------------------
+Q20: What does the word "obstinate" mean?
+A20: Stubborn
+------------------------------------------------
+Q21: Identify the misplaced modifier: She almost solved every problem in an hour.
+A21: Error
+------------------------------------------------
+Q1: What does "capitulate" mean?
+A1: Surrender
+------------------------------------------------
+Q2: Which device is in “The dawn tiptoed over the hills”?
+A2: personification
+------------------------------------------------
+Q3: Identify the cleft focus: “It was determination that triumphed.” Which is emphasized?
+A3: Error
+------------------------------------------------
+Q1: What is the plural form of "phenomenon"?
+A1: Error
+------------------------------------------------
+Q1: Fill in the blank: “He insisted that she ____ present.”
+A1: be
+------------------------------------------------
+Q2: Which sentence uses the subjunctive correctly?
+A2: It is vital that he attend.
+------------------------------------------------
+Q3: Identify the split infinitive:
+A3: To boldly go
+------------------------------------------------
+Q4: Identify the split infinitive:
+A4: To boldly go
+------------------------------------------------
+Q1: Complete the analogy: Poet is to verse as painter is to _____.
+A1: painting
+------------------------------------------------
+Q2: Identify the noun clause: “What you said matters.”
+A2: What you said
+------------------------------------------------
+Q3: What does "ubiquitous" mean?
+A3: Everywhere
+------------------------------------------------
+Q4: What is a synonym for "intelligent"?
+A4: Smart
+------------------------------------------------
+Q5: What does "ubiquitous" mean?
+A5: Everywhere
+------------------------------------------------
+Q6: Complete the analogy: Pen is to write as brush is to _____.
+A6: paint
+------------------------------------------------
+Q7: What tense is used in "He will have finished by tomorrow"?
+A7: Future perfect
+------------------------------------------------
+Q8: Select correct inversion:
+A8: Never have I felt so happy.
+------------------------------------------------
+Q9: Select the correct inversion: “Never ___ she seen such talent.”
+A9: has
+------------------------------------------------
+Q10: Choose the correct tag question: “They’ve seen this movie, ____?”
+A10: haven’t they
+------------------------------------------------
+Q11: Identify the noun phrase: “Several old books lay on the table.”
+A11: Several old books
+------------------------------------------------
+Q12: Subjunctive: It is crucial that she _____ submit on time.
+A12: submit
+------------------------------------------------
+Q13: Identify the noun clause: “What he did was amazing.”
+A13: What he did
+------------------------------------------------
+Q14: What type of figurative language is "The classroom was a zoo"?
+A14: Metaphor
+------------------------------------------------
+Q15: What is the antonym of "superfluous"?
+A15: Essential
+------------------------------------------------
+Q16: Identify the fused participle: 'Dinner served, they left promptly.'
+A16: Dinner served
+------------------------------------------------
+Q17: Identify the correct synonym for "ameliorate".
+A17: Improve
+------------------------------------------------
+Q18: Which sentence illustrates antithesis?
+A18: Error
+------------------------------------------------
+Q1: Complete the analogy: Sculptor : statue :: writer : _____.
+A1: novel
+------------------------------------------------
+Q2: Identify the misplaced modifier: Only she saw the movie last night.
+A2: Only she
+------------------------------------------------
+Q3: Identify the dangling modifier: After reading the book, the ending disappointed me.
+A3: After reading the book
+------------------------------------------------
+Q4: Select the correct use of ellipsis: “Well… that was unexpected.”
+A4: Well… that was unexpected.
+------------------------------------------------
+Q5: Choose the correct inversion: “Never ___ I seen such skill.”
+A5: have
+------------------------------------------------
+Q6: Identify the fused participle: "The work done, they left."
+A6: The work done
+------------------------------------------------
+Q7: Identify the fused participle: "The work done, they left."
+A7: The work done
+------------------------------------------------
+Q8: Select the correct use of ellipsis: “I… might go later.”
+A8: I… might go later.
+------------------------------------------------
+Q9: Identify the inverted sentence for emphasis:
+A9: Seldom have I seen such skill.
+------------------------------------------------
+Q10: Identify the inverted sentence for emphasis:
+A10: Seldom have I seen such skill.
+------------------------------------------------
+Q11: Identify the inverted sentence for emphasis:
+A11: Seldom have I seen such skill.
+------------------------------------------------
+Q12: Choose the correct inversion: “Scarcely ____ I finish when he arrived.”
+A12: had
+------------------------------------------------
+Q13: Select the correct inversion: “Never ___ I heard such beauty.”
+A13: have
+------------------------------------------------
+Q14: Identify the correctly spelled word.
+A14: Receive
+------------------------------------------------
+Q15: Which sentence uses the future perfect tense?
+A15: By sunset, she will have finished.
+------------------------------------------------
+Q16: Which device is in “The dawn tiptoed over the hills”?
+A16: personification
+------------------------------------------------
+Q17: Which device is in “The dawn tiptoed over the hills”?
+A17: personification
+------------------------------------------------
+Q18: Select the transition for addition: “____, we must review the draft.”
+A18: Furthermore
+------------------------------------------------
+Q19: Which sentence shows a mixed conditional?
+A19: If she had trained, she would be stronger now.
+------------------------------------------------
+Q20: Fill in the blank: “Scarcely ___ the play ended when the crowd cheered.”
+A20: had
+------------------------------------------------
+Q21: Which sentence is correctly punctuated?
+A21: Let's eat, grandma.
+------------------------------------------------
+Q22: Which of these words is a homograph?
+A22: Lead (metal)/Lead (guide)
+------------------------------------------------
+Q23: Which of these words is a homograph?
+A23: Error
+------------------------------------------------
+Q1: What is an antonym for "meticulous"?
+A1: Sloppy
+------------------------------------------------
+Q2: Identify the noun phrase: “A glimmer of hope shone brightly.”
+A2: A glimmer of hope
+------------------------------------------------
+Q3: Choose the subjunctive form: “I insist that she ___ here.”
+A3: be
+------------------------------------------------
+Q4: Choose the subjunctive form: “I insist that she ___ here.”
+A4: be
+------------------------------------------------
+Q5: Choose the subjunctive form: “I insist that she ___ here.”
+A5: be
+------------------------------------------------
+Q6: Choose the subjunctive form: “I insist that she ___ here.”
+A6: be
+------------------------------------------------
+Q7: Choose the subjunctive form: “I insist that she ___ here.”
+A7: be
+------------------------------------------------
+Q8: Choose the subjunctive form: “I insist that she ___ here.”
+A8: be
+------------------------------------------------
+Q9: Choose the subjunctive form: “I insist that she ___ here.”
+A9: be
+------------------------------------------------
+Q10: Choose the subjunctive form: “I insist that she ___ here.”
+A10: be
+------------------------------------------------
+Q11: Choose the subjunctive form: “I insist that she ___ here.”
+A11: be
+------------------------------------------------
+Q12: Choose the subjunctive form: “I insist that she ___ here.”
+A12: be
+------------------------------------------------
+Q13: Choose the subjunctive form: “I insist that she ___ here.”
+A13: be
+------------------------------------------------
+Q14: Choose the subjunctive form: “I insist that she ___ here.”
+A14: be
+------------------------------------------------
+Q15: Choose the subjunctive form: “I insist that she ___ here.”
+A15: be
+------------------------------------------------
+Q16: Choose the subjunctive form: “I insist that she ___ here.”
+A16: be
+------------------------------------------------
+Q17: Choose the subjunctive form: “I insist that she ___ here.”
+A17: be
+------------------------------------------------
+Q1: Identify the misplaced modifier: She nearly finished all her homework.
+A1: The misplaced modifier in the sentence "She nearly finished all her homework" is "nearly." This adverb is generally considered misplaced if the intended meaning is that she finished *almost all* of her homework. In such a case, "nearly" should modify "all her homework" (e.g., "She finished nearly all her homework"). In its current position ("She nearly finished all her homework"), "nearly" modifies "finished," implying that the *act of finishing* all her homework was almost complete.
+
+Given the options, we need to choose the one that best identifies the misplaced element or the phrase where the misplacement occurs.
+
+1.  **She nearly finished**: This phrase includes the subject, the misplaced modifier, and the verb it's currently modifying.
+2.  **finished all her homework**: This is the predicate, but it does not contain the modifier "nearly."
+3.  **all her homework**: This is the direct object phrase, which "nearly" might be intended to modify.
+4.  **nearly finished all**: This phrase specifically captures the modifier "nearly" as it appears *before* "finished" and *before* "all." This highlights the sequence of words where the misplacement and ambiguity arise. If "nearly" should modify "all," its position before "finished" makes it misplaced.
+5.  **homework nearly**: This is an incomplete and incorrect phrase.
+
+The option "nearly finished all" most accurately points to the segment of the sentence where the modifier "nearly" is positioned incorrectly relative to what it is arguably intended to modify ("all her homework"), instead modifying "finished."
+
+nearly finished all
+------------------------------------------------
+Q2: Identify the misplaced modifier: She nearly finished all her homework.
+A2: nearly
+------------------------------------------------
+Q3: Select the correct interpretation of the idiom “bark up the wrong tree.”
+A3: To pursue a mistaken course of action.
+------------------------------------------------
+Q4: Identify the rhetorical device: “Let us never negotiate out of fear, but let us never fear to negotiate.”
+A4: Chiasmus
+------------------------------------------------
+Q5: Which device is in “The dawn tiptoed over the hills”?
+A5: personification
+------------------------------------------------
+Q6: Choose future perfect continuous:
+A6: By noon, I will have been studying.
+------------------------------------------------
+Q7: Choose the correct use of the semicolon and colon: “She had one goal ____ to win.”
+A7: She had one goal: to win.
+------------------------------------------------
+Q8: Select the antonym of "robust":
+A8: Weak
+------------------------------------------------
+Q9: Which sentence correctly uses a semicolon?
+A9: She loves to read; she visits the library weekly.
+------------------------------------------------
+Q10: Identify the cleft focus: “It was clarity that made the difference.” Which is emphasized?
+A10: clarity
+------------------------------------------------
+Q11: Which word is an antonym of “benevolent”?
+A11: malevolent
+------------------------------------------------
+Q12: Which of these is an example of a metaphor?
+A12: The classroom was a zoo.
+------------------------------------------------
+Q13: What does “to break the ice” mean?
+A13: Start a conversation
+------------------------------------------------
+Q14: Choose the meaning of the idiom: “to spill the beans” means to _____.
+A14: reveal a secret
+------------------------------------------------
+Q15: Identify the noun clause: “What he said surprised us.”
+A15: What he said
+------------------------------------------------
+Q16: Which literary device is used in "Her eyes were sparkling diamonds"?
+A16: Metaphor
+------------------------------------------------
+Q17: Choose the correctly punctuated complex list: 'We invited Alice, the speaker; Bob, the organizer; and Cara, the moderator.'
+A17: As shown, We invited Alice the speaker; Bob the organizer; and Cara the moderator.
+------------------------------------------------
+Q18: Choose the correctly punctuated complex list: 'We invited Alice, the speaker; Bob, the organizer; and Cara, the moderator.'
+A18: There is a significant issue with the provided options. The question states: "Choose the correctly punctuated complex list: 'We invited Alice, the speaker; Bob, the organizer; and Cara, the moderator.'"
+
+This structure implies that the string in single quotes:
+`We invited Alice, the speaker; Bob, the organizer; and Cara, the moderator.`
+is the correctly punctuated complex list, and you are asked to choose this exact text from the given options.
+
+Let's examine the options:
+
+1.  **As shown, We invited Alice the speaker; Bob the organizer; and Cara the moderator.**
+    *   This option is incorrect. It misses commas for the appositives (e.g., "Alice the speaker" should be "Alice, the speaker"). Also, it includes "As shown," at the beginning.
+
+2.  **We invited Alice, the speaker, Bob, the organizer, and Cara, the moderator.**
+    *   This option is incorrect as a "complex list" according to standard English grammar and the example provided in the question. While it correctly uses commas to set off the appositives within each item (e.g., "Alice, the speaker"), it incorrectly uses commas to separate the main list items themselves. For complex lists where items contain internal commas, semicolons should be used to separate the main items for clarity (as shown in the example provided in the question).
+
+3.  **We invited Alice; the speaker, Bob; the organizer; and Cara; the moderator.**
+    *   This option is incorrect. It misuses semicolons and commas, incorrectly punctuating the appositives (e.g., "Alice; the speaker" should be "Alice, the speaker").
+
+The exact text of the correctly punctuated complex list provided in the question (`We invited Alice, the speaker; Bob, the organizer; and Cara, the moderator.`) is not present among the three options.
+
+However, if one is forced to choose the "least incorrect" option or the option that is closest to being grammatically sound (even if not perfectly matching the definition of a complex list's separators), Option 2 correctly punctuates the appositives themselves ("Alice, the speaker"). Its only major flaw is the use of commas instead of semicolons as the main list separators. Options 1 and 3 have more fundamental punctuation errors within the list items.
+
+Given the strict instruction "Provide ONLY the exact text of the correct choice from these options" and the fact that none of the options are truly "correctly punctuated" as a complex list following standard rules and the example provided in the question, there is an inherent flaw in the problem.
+
+If I must provide one of the options, acknowledging its flaws, I would select the one that at least correctly handles the appositive punctuation.
+
+We invited Alice, the speaker, Bob, the organizer, and Cara, the moderator.
+------------------------------------------------
+Q19: True or False: An ellipsis (…) indicates omission or a trailing thought.
+A19: True
+------------------------------------------------
+Q20: Select correct inversion:
+A20: Never had he felt so alive.
+------------------------------------------------
+Q21: Choose the sentence with correct inversion:
+A21: Never have I seen such chaos.
+------------------------------------------------
+Q22: What does "ubiquitous" mean?
+A22: Error
+------------------------------------------------
+Q1: Which verb form correctly completes: "If I _____ rich, I would travel."
+A1: were
+------------------------------------------------
+Q2: Which verb form correctly completes: "If I _____ rich, I would travel."
+A2: were
+------------------------------------------------
+Q3: Choose the correctly punctuated complex list: 'Guests: Alice, the director; Bob, the manager; and Cara, the assistant.'
+A3: Guests: Alice, the director; Bob, the manager; and Cara, the assistant.
+------------------------------------------------
+Q4: Choose the correctly punctuated complex list: 'Guests: Alice, the director; Bob, the manager; and Cara, the assistant.'
+A4: Guests: Alice, the director; Bob, the manager; and Cara, the assistant.
+------------------------------------------------
+Q5: What does “to bite the bullet” mean?
+A5: To face a difficult situation bravely
+------------------------------------------------
+Q6: Identify the fused participle in: "Work completed, they rested."
+A6: Work completed
+------------------------------------------------
+Q7: Which sentence demonstrates parallelism?
+A7: She likes reading, swimming, and jogging.
+------------------------------------------------
+Q8: Select the correct inversion: “Never ___ she seen such talent.”
+A8: has
+------------------------------------------------
+Q9: Choose the correct subjunctive: “I insist that she ___ attend the meeting.”
+A9: attend
+------------------------------------------------
+Q10: True or False: "A split infinitive occurs when a word separates “to” from its verb."
+A10: True
+------------------------------------------------
+Q11: Identify the noun clause: “What he did matters.”
+A11: What he did
+------------------------------------------------
+Q12: Which is the correct possessive form of 'James'?
+A12: James's
+------------------------------------------------
+Q13: Choose the correctly punctuated complex list: 'Speakers: Alice, the chair; Bob, the secretary; and Cara, the treasurer.'
+A13: Speakers: Alice, the chair; Bob, the secretary; and Cara, the treasurer.
+------------------------------------------------
+Q14: Choose the correctly punctuated complex list: 'Speakers: Alice, the chair; Bob, the secretary; and Cara, the treasurer.'
+A14: Speakers: Alice, the chair; Bob, the secretary; and Cara, the treasurer.
+------------------------------------------------
+Q15: Select the correct plural of "thesis":
+A15: Theses
+------------------------------------------------
+Q16: Identify the correct comparative form: "She is ____ intelligent than him."
+A16: more
+------------------------------------------------
+Q17: Identify the cleft focus: “It was honesty that impressed me.” Which is emphasized?
+A17: honesty
+------------------------------------------------
+Q18: Which sentence correctly uses a semicolon with a conjunctive adverb?
+A18: I was late; however, I still finished on time.
+------------------------------------------------
+Q19: Identify the misplaced modifier: Only she saw the movie last night.
+A19: Only she
+------------------------------------------------
+Q20: True or False: “Literally” can only be used to describe something that actually happened.
+A20: False
+------------------------------------------------
+Q21: What does "ephemeral" mean?
+A21: Short-lived
+------------------------------------------------
+Q22: True or False: A restrictive clause cannot be omitted without altering meaning.
+A22: Error
+------------------------------------------------
+Q1: Identify the irony: A fire station burned down.
+A1: Situational
+------------------------------------------------
+Q2: Identify the dangling modifier: After finishing the exam, the relief was immense.
+A2: After finishing the exam
+------------------------------------------------
+Q3: What type of figurative language is 'the wind whispered'?
+A3: Personification
+------------------------------------------------
+Q4: Choose the correct indirect speech: "She said, "I am happy.""
+A4: She said she was happy.
+------------------------------------------------
+Q5: Identify the type of clause: “Whatever you decide will be fine.”
+A5: Noun clause
+------------------------------------------------
+Q6: Choose the correctly punctuated complex list:
+A6: We saw Anna, the artist; Ben, the biologist; and Cara, the chemist.
+------------------------------------------------
+Q7: Choose the correct inversion: “Never ___ I seen such skill.”
+A7: have
+------------------------------------------------
+Q8: True or False: An ellipsis (…) can indicate omission or pause.
+A8: True
+------------------------------------------------
+Q9: Select the participial phrase: “Driven by curiosity, she explored.”
+A9: Driven by curiosity
+------------------------------------------------
+Q10: Identify the split infinitive:
+A10: To boldly go where no one has gone.
+------------------------------------------------
+Q11: Choose the meaning of the idiom: “to play devil’s advocate” means to _____.
+A11: argue the opposite
+------------------------------------------------
+Q12: Which word correctly completes the sentence: “The research provided a comprehensive ____ of the data.”
+A12: analysis
+------------------------------------------------
+Q13: Choose the correct plural form of "cactus".
+A13: Cacti
+------------------------------------------------
+Q14: What does "immutable" mean?
+A14: Fixed
+------------------------------------------------
+Q15: Which sentence uses the future perfect tense correctly?
+A15: By tomorrow, I will have finished the report.
+------------------------------------------------
+Q16: Select the participial phrase: “Bewildered by the results, she paused.”
+A16: Bewildered by the results
+------------------------------------------------
+Q17: Choose the correctly inverted sentence:
+A17: Rarely has he seen such beauty.
+------------------------------------------------
+Q18: Identify the device: “See no evil, hear no evil, speak no evil.”
+A18: Epistrophe
+------------------------------------------------
+Q19: True or False: An ellipsis (…) can indicate omission or suspense.
+A19: True
+------------------------------------------------
+Q20: Identify the rhetorical device: “He stole her heart and her money.”
+A20: Zeugma
+------------------------------------------------
+Q21: Identify the noun clause: “What we decide matters most.”
+A21: What we decide
+------------------------------------------------
+Q22: Choose the mixed conditional: “If she had studied harder, she _____ more confident now.”
+A22: Error
+------------------------------------------------
+Q1: Identify the participial phrase: “Thrilled by the outcome, they celebrated all night.”
+A1: Thrilled by the outcome
+------------------------------------------------
+Q2: Choose the best synonym for "mitigate".
+A2: Lessen
+------------------------------------------------
+Q3: Choose the correct em dash usage:
+A3: She whispered—softly—to avoid waking him.
+------------------------------------------------
+Q4: True or False: A nonrestrictive clause requires commas.
+A4: True
+------------------------------------------------
+Q5: Which figure of speech is in “The wind howled a mournful tune”?
+A5: personification
+------------------------------------------------
+Q6: Select the correct use of ellipsis: “I might… consider it.”
+A6: I might… consider it.
+------------------------------------------------
+Q7: Which sentence correctly uses a comma?
+A7: Although it rained, the event continued.
+------------------------------------------------
+Q8: Choose the antonym of "placate":
+A8: Aggravate
+------------------------------------------------
+Q9: Identify the rhetorical device: “She opened her heart and her wallet.”
+A9: Zeugma
+------------------------------------------------
+Q10: Choose the correct form: "Neither John nor his brothers ____ here."
+A10: are
+------------------------------------------------
+Q11: Identify the error: She made him to apologize.
+A11: to apologize
+------------------------------------------------
+Q12: Select the correctly inverted sentence:
+A12: Never did I agree to such terms.
+------------------------------------------------
+Q13: What is an antonym of "frugal"?
+A13: Lavish
+------------------------------------------------
+Q14: Identify the misplaced modifier: She almost completed all tasks yesterday.
+A14: almost completed
+------------------------------------------------
+Q15: Identify misplaced modifier: She only wrote five letters.
+A15: only wrote
+------------------------------------------------
+Q16: Identify the dangling modifier: “After reading the letter, the truth was shocking.”
+A16: After reading the letter, the truth was shocking
+------------------------------------------------
+Q17: Identify the dangling modifier: “After reading the letter, the truth was shocking.”
+A17: After reading the letter, the truth was shocking
+------------------------------------------------
+Q18: Identify the dangling modifier: “After reading the letter, the truth was shocking.”
+A18: After reading the letter
+------------------------------------------------
+Q19: Which uses future perfect continuous tense?
+A19: By then, I will have been working.
+------------------------------------------------
+Q20: Fill in the blank: “Scarcely ___ the guests arrived when the storm began.”
+A20: had
+------------------------------------------------
+Q21: Choose the correct use of the em dash:
+A21: Her decision—after long thought—was final.
+------------------------------------------------
+Q22: Identify an example of a simile:
+A22: Error
+------------------------------------------------
+Q1: Choose correct semicolon usage:
+A1: She felt cold; consequently, she wore a coat.
+------------------------------------------------
+Q2: Select the correct use of ellipsis: “Well… that was unexpected.”
+A2: Error
+------------------------------------------------
+Q1: True or False: 'Em dashes can replace commas, parentheses, or colons.'
+A1: True
+------------------------------------------------
+Q2: True or False: An ellipsis (…) can indicate omission or suspense.
+A2: True
+------------------------------------------------
+Q3: Select the correct use of ellipsis: “I suppose… but I’m not sure.”
+A3: I suppose… but I’m not sure.
+------------------------------------------------
+Q4: Which is an example of onomatopoeia?
+A4: The clock ticked loudly.
+------------------------------------------------
+Q5: What does “to break the ice” mean?
+A5: Start a conversation
+------------------------------------------------
+Q6: Choose the correct subjunctive: “I insist that she ___ present.”
+A6: be
+------------------------------------------------
+Q7: Select the correct subjunctive: It is essential that he _____ attend the meeting.
+A7: should
+------------------------------------------------
+Q8: Choose the synonym of "ardent".
+A8: Passionate
+------------------------------------------------
+Q9: True or False: A restrictive clause cannot be omitted without altering meaning.
+A9: True
+------------------------------------------------
+Q10: True or False: A restrictive clause cannot be omitted without altering meaning.
+A10: True
+------------------------------------------------
+Q11: True or False: “An oxymoron combines contradictory terms for effect.”
+A11: True
+------------------------------------------------
+Q12: What is the meaning of the idiom "let the cat out of the bag"?
+A12: To reveal a secret
+------------------------------------------------
+Q13: Select the correct form of the adjective: "She is ___ than her sister."
+A13: taller
+------------------------------------------------
+Q14: Choose the correct subjunctive:
+A14: I insist that he arrive on time.
+------------------------------------------------
+Q15: Identify the noun clause: “What you decide matters.”
+A15: What you decide
+------------------------------------------------
+Q16: Which literary device is used in "as brave as a lion"?
+A16: Simile
+------------------------------------------------
+Q17: Which sentence illustrates a mixed conditional?
+A17: If she had studied, she would pass the exam now.
+------------------------------------------------
+Q18: Which is an antonym of “opaque”?
+A18: transparent
+------------------------------------------------
+Q19: Choose the correct inversion: “Never _____ I experienced such joy.”
+A19: have
+------------------------------------------------
+Q20: Identify the fused participle: "Tasks completed, they left."
+A20: Tasks completed
+------------------------------------------------
+Q21: "Tacit" most closely means:
+A21: Silent
+------------------------------------------------
+Q22: What tense is "They will have left by noon"?
+A22: Error
+------------------------------------------------
+Q1: Identify the cleft focus: “It was perseverance that won.” Which is emphasized?
+A1: perseverance
+------------------------------------------------
+Q2: Which device is in “The dawn tiptoed over the hills”?
+A2: personification
+------------------------------------------------
+Q3: In literature, what is "foreshadowing"?
+A3: Predicting future events
+------------------------------------------------
+Q4: Select the correct ellipsis usage: “Well… I suppose so.”
+A4: Well… I suppose so.
+------------------------------------------------
+Q5: Identify the literary device: "The stars danced playfully in the sky."
+A5: Personification
+------------------------------------------------
+Q6: Which is an example of polysyndeton?
+A6: He laughed, and he cried, and he danced.
+------------------------------------------------
+Q7: What figure of speech is used in "time flies"?
+A7: personification
+------------------------------------------------
+Q8: Fill in the blank: “Hardly ___ the meeting began when the fire alarm rang.”
+A8: had
+------------------------------------------------
+Q9: Fill in the blank: “Hardly ___ the meeting began when the fire alarm rang.”
+A9: had
+------------------------------------------------
+Q10: Identify the dangling modifier: “While writing the essay, mistakes appeared.”
+A10: While writing the essay
+------------------------------------------------
+Q11: True or False: An ellipsis (…) can show omission or a trailing thought.
+A11: True
+------------------------------------------------
+Q12: Which sentence correctly uses "effect"?
+A12: The weather affects my mood.
+------------------------------------------------
+Q13: Which device is in “The clouds cried tears”?
+A13: personification
+------------------------------------------------
+Q14: What is the meaning of "fortuitous"?
+A14: Accidental
+------------------------------------------------
+Q15: Identify the fused participle: "Report completed, they went home."
+A15: Report completed
+------------------------------------------------
+Q16: The antonym of "verbose" is:
+A16: Succinct
+------------------------------------------------
+Q17: Which sentence illustrates antithesis?
+A17: To err is human; to forgive, divine.
+------------------------------------------------
+Q18: Identify the participial phrase: “Tired from the journey, they slept immediately.”
+A18: Tired from the journey
+------------------------------------------------
+Q19: Identify the rhetorical device: “To be or not to be, that is the question.”
+A19: Antithesis
+------------------------------------------------
+Q20: Which of these sentences correctly uses a semicolon?
+A20: I have a dog; he is small.
+------------------------------------------------
+Q21: Identify the correct plural form of "octopus".
+A21: Octopuses
+------------------------------------------------
+Q22: Identify the error in this sentence: “He insisted on to go there himself.”
+A22: Error
+------------------------------------------------
+Q1: Choose the correct plural form of "cactus".
+A1: Cacti
+------------------------------------------------
+Q2: Choose the correct antonym for "transparent":
+A2: Opaque
+------------------------------------------------
+Q3: Choose the correctly spelled word:
+A3: environment
+------------------------------------------------
+Q4: What is the meaning of "fortuitous"?
+A4: Accidental
+------------------------------------------------
+Q5: The opposite of "innovate" is:
+A5: Maintain
+------------------------------------------------
+Q6: Select the sentence containing a split infinitive:
+A6: To boldly speak the truth is hard.
+------------------------------------------------
+Q7: Which sentence illustrates nominalization?
+A7: Their criticism of the policy was fierce.
+------------------------------------------------
+Q8: Choose future perfect continuous:
+A8: By noon, I will have been studying.
+------------------------------------------------
+Q9: True or False: An ellipsis (…) can indicate an unfinished thought.
+A9: True
+------------------------------------------------
+Q10: Identify the literary device used in "as busy as a bee".
+A10: Simile
+------------------------------------------------
+Q11: Identify the antonym of "ephemeral":
+A11: Permanent
+------------------------------------------------
+Q12: Identify the split infinitive:
+A12: To boldly go where no one has gone.
+------------------------------------------------
+Q13: What does "zealous" mean?
+A13: Enthusiastic
+------------------------------------------------
+Q14: Identify the noun clause: “Whatever happens, stay calm.”
+A14: Whatever happens, happens
+------------------------------------------------
+Q15: Identify the noun phrase: “A glimmer of hope brightened the room.”
+A15: A glimmer of hope
+------------------------------------------------
+Q16: Complete the analogy: Editor is to manuscript as conductor is to _____.
+A16: score
+------------------------------------------------
+Q17: What does "ubiquitous" mean?
+A17: Everywhere
+------------------------------------------------
+Q18: Select the transition for emphasis: “____, this is crucial.”
+A18: Indeed
+------------------------------------------------
+Q19: Select the transition for emphasis: “____, this must be addressed.”
+A19: Indeed
+------------------------------------------------
+Q20: Choose the correct gerund: “___ early helps you succeed.”
+A20: Getting up
+------------------------------------------------
+Q21: Select the correct subjunctive: It is vital that he _____ be informed immediately.
+A21: be
+------------------------------------------------
+Q22: Which device is in “The night swallowed the town”?
+A22: personification
+------------------------------------------------
+Q23: Select the correct use of ellipsis: “Well… I suppose so.”
+A23: Error
+------------------------------------------------
